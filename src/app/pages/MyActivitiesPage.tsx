@@ -134,8 +134,7 @@ export function MyActivitiesPage() {
                   <TableHead>Category</TableHead>
                   <TableHead>Date</TableHead>
                   <TableHead>Status</TableHead>
-                  <TableHead className="text-center">Score</TableHead>
-                  <TableHead className="text-right">Actions</TableHead>
+                 
                 </TableRow>
               </TableHeader>
               <TableBody>
@@ -169,7 +168,7 @@ export function MyActivitiesPage() {
                       <TableCell>
                         {getStatusBadge(activity.status)}
                       </TableCell>
-                      <TableCell className="text-center">
+                      {/* <TableCell className="text-center">
                         {activity.score != null ? (
                           <span className="text-lg text-[#388E3C]">{activity.score}</span>
                         ) : (
@@ -194,7 +193,7 @@ export function MyActivitiesPage() {
                             </>
                           )}
                         </div>
-                      </TableCell>
+                      </TableCell> */}
                     </TableRow>
                   ))
                 )}

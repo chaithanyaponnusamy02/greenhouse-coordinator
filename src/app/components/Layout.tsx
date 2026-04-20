@@ -19,7 +19,6 @@ const menuItems = [
   { icon: LayoutDashboard, label: 'Dashboard', path: '/dashboard' },
   { icon: PlusCircle, label: 'Add Activity', path: '/dashboard/add-activity' },
   { icon: FileText, label: 'My Activities', path: '/dashboard/my-activities' },
-  { icon: Award, label: 'Scores & Evaluation', path: '/dashboard/scores' },
   
   { icon: User, label: 'Profile', path: '/dashboard/profile' },
 ];
